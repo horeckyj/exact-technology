@@ -22,7 +22,7 @@
 
 /* Animated lemniscate used in the About page stats */
 .lemniscate-path {
-  stroke-dasharray: 20 12;
+  stroke-dasharray: 17.8 14.2;
   animation: lemniscate-dash 2.5s linear infinite;
 }
 
