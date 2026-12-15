@@ -6,7 +6,8 @@ import { useTranslation } from 'react-i18next';
 import { resolveAssetUrl } from '../utils/assetPath';
 
 const LEMNISCATE_PATH =
-  'M 100 70 C 100 46, 44 46, 44 70 C 44 94, 100 94, 100 70 C 100 46, 156 46, 156 70 C 156 94, 100 94, 100 70';
+  'M 100 70 C 91 61.9, 83 48.4, 70 48.4 C 56 48.4, 46 58.3, 46 70 C 46 81.7, 56 91.6, 70 91.6 C 83 91.6, 91 78.1, 100 70 ' +
+  'C 109 61.9, 117 48.4, 130 48.4 C 144 48.4, 154 58.3, 154 70 C 154 81.7, 144 91.6, 130 91.6 C 117 91.6, 109 78.1, 100 70';
 
 const About: React.FC = () => {
   const { t } = useTranslation();
@@ -19,7 +20,7 @@ const About: React.FC = () => {
       label: t('about.stats.s4'),
       value: (
         <svg
-          viewBox="38 48 124 50"
+          viewBox="38 42 124 56"
           className="w-24 h-10 sm:w-24 sm:h-10 overflow-visible"
           role="img"
           aria-label="∞"
@@ -36,10 +37,10 @@ const About: React.FC = () => {
             d={LEMNISCATE_PATH}
             fill="none"
             stroke="url(#lemniscateGradient)"
-            strokeWidth={5}
+            strokeWidth={7.2}
             strokeLinecap="round"
           />
-          <circle r={5} fill="#ffffff" className="lemniscate-dot">
+          <circle r={6} fill="#ffffff" className="lemniscate-dot">
             <animateMotion dur="3.5s" repeatCount="indefinite" path={LEMNISCATE_PATH} />
           </circle>
         </svg>
